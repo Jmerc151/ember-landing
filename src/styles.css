@@ -1,0 +1,97 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg-dark: #0B1A12;
+  --bg-card: #122A1B;
+  --bg-card-hover: #1A3D28;
+  --gold: #B8922A;
+  --gold-dim: #9A7A24;
+  --gold-glow: rgba(184, 146, 42, 0.15);
+  --cream: #F7F4EF;
+  --cream-dim: rgba(247, 244, 239, 0.7);
+  --cream-faint: rgba(247, 244, 239, 0.4);
+  --green-mid: #2D7A52;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Outfit', -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  background: var(--bg-dark);
+  color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Scroll animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s cubic-bezier(0.22, 0.68, 0, 1), transform 0.7s cubic-bezier(0.22, 0.68, 0, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button styles */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 36px;
+  background: var(--gold);
+  color: #0B1A12;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.btn-primary:hover {
+  background: #C9A333;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(184, 146, 42, 0.3);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: transparent;
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.5px solid rgba(184, 146, 42, 0.4);
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+.btn-outline:hover {
+  border-color: var(--gold);
+  background: rgba(184, 146, 42, 0.08);
+}
+
+/* Section spacing */
+section {
+  padding: 100px 24px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section { padding: 72px 20px; }
+}
