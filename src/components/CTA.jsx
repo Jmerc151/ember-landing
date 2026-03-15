@@ -38,48 +38,65 @@ export default function CTA() {
             fontSize: 17, color: 'var(--cream-dim)', fontWeight: 300,
             maxWidth: 480, margin: '0 auto 40px', lineHeight: 1.6
           }}>
-            Get early access to Ember. Free for your first restaurant.
+            Start your 14-day free trial. No credit card required.
           </p>
 
-          {submitted ? (
-            <div style={{
-              padding: '20px 32px', background: 'rgba(184,146,42,0.12)',
-              border: '1px solid rgba(184,146,42,0.3)', borderRadius: 16,
-              display: 'inline-block'
+          <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 48 }}>
+            <a href="https://sous-frontend.vercel.app" className="btn-primary" style={{ fontSize: 18, padding: '18px 44px' }}>
+              Start Free Trial →
+            </a>
+            <a href="#pricing" className="btn-outline">
+              View Pricing
+            </a>
+          </div>
+
+          <div style={{
+            borderTop: '1px solid rgba(255,255,255,0.06)',
+            paddingTop: 40, maxWidth: 480, margin: '0 auto'
+          }}>
+            <p style={{
+              fontSize: 14, color: 'var(--cream-faint)', marginBottom: 16, fontWeight: 400
             }}>
-              <p style={{ fontSize: 18, fontWeight: 600, color: 'var(--gold)' }}>
-                You're on the list!
-              </p>
-              <p style={{ fontSize: 14, color: 'var(--cream-faint)', marginTop: 6 }}>
-                We'll reach out when your kitchen is ready.
-              </p>
-            </div>
-          ) : (
-            <form onSubmit={handleSubmit} style={{
-              display: 'flex', gap: 12, maxWidth: 460, margin: '0 auto',
-              flexWrap: 'wrap', justifyContent: 'center'
-            }}>
-              <input
-                type="email"
-                required
-                placeholder="you@restaurant.com"
-                value={email}
-                onChange={e => setEmail(e.target.value)}
-                style={{
-                  flex: 1, minWidth: 240, padding: '16px 20px',
-                  background: 'var(--bg-card)', border: '1px solid rgba(255,255,255,0.1)',
-                  borderRadius: 50, color: 'var(--cream)',
-                  fontSize: 15, fontFamily: 'var(--sans)',
-                  outline: 'none', transition: 'border-color 0.2s'
-                }}
-                onFocus={e => e.target.style.borderColor = 'var(--gold)'}
-                onBlur={e => e.target.style.borderColor = 'rgba(255,255,255,0.1)'}
-              />
-              <button type="submit" className="btn-primary" disabled={loading}>
-                {loading ? 'Sending...' : 'Get Early Access'}
-              </button>
-            </form>
-          )}
+              Or get notified when we launch new features:
+            </p>
+
+            {submitted ? (
+              <div style={{
+                padding: '16px 28px', background: 'rgba(184,146,42,0.12)',
+                border: '1px solid rgba(184,146,42,0.3)', borderRadius: 16,
+                display: 'inline-block'
+              }}>
+                <p style={{ fontSize: 16, fontWeight: 600, color: 'var(--gold)' }}>
+                  You're on the list!
+                </p>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} style={{
+                display: 'flex', gap: 12, maxWidth: 420, margin: '0 auto',
+                flexWrap: 'wrap', justifyContent: 'center'
+              }}>
+                <input
+                  type="email"
+                  required
+                  placeholder="you@restaurant.com"
+                  value={email}
+                  onChange={e => setEmail(e.target.value)}
+                  style={{
+                    flex: 1, minWidth: 220, padding: '14px 18px',
+                    background: 'var(--bg-card)', border: '1px solid rgba(255,255,255,0.1)',
+                    borderRadius: 50, color: 'var(--cream)',
+                    fontSize: 14, fontFamily: 'var(--sans)',
+                    outline: 'none', transition: 'border-color 0.2s'
+                  }}
+                  onFocus={e => e.target.style.borderColor = 'var(--gold)'}
+                  onBlur={e => e.target.style.borderColor = 'rgba(255,255,255,0.1)'}
+                />
+                <button type="submit" className="btn-outline" disabled={loading} style={{ padding: '14px 24px', fontSize: 14 }}>
+                  {loading ? '...' : 'Notify Me'}
+                </button>
+              </form>
+            )}
+          </div>
         </div>
       </div>
     </section>

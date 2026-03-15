@@ -38,7 +38,7 @@ export default function Hero() {
         </p>
 
         <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <a href="#get-started" className="btn-primary">Get Started Free</a>
+          <a href="https://sous-frontend.vercel.app" className="btn-primary">Get Started Free</a>
           <a href="#features" className="btn-outline">See Features</a>
         </div>
       </div>
