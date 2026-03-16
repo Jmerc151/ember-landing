@@ -163,7 +163,7 @@ export default function Pricing() {
               </ul>
 
               <a
-                href={plan.price !== null ? 'https://sous-frontend.vercel.app' : 'mailto:hello@emberkit.com'}
+                href={plan.price !== null ? 'https://sous-frontend.vercel.app' : 'mailto:johnmercurio151@gmail.com?subject=Ember Enterprise Inquiry'}
                 className={plan.accent ? 'btn-primary' : 'btn-outline'}
                 style={{
                   width: '100%', justifyContent: 'center',
