@@ -1,18 +1,18 @@
 const problems = [
   {
     icon: '📋',
-    title: 'Scattered checklists',
-    desc: 'Laminated sheets get ignored. Paper lists go missing. Nobody knows if opening was actually done right.'
-  },
-  {
-    icon: '📱',
-    title: 'Group text chaos',
-    desc: 'Important updates buried in a thread of memes and call-outs. Your team misses what matters.'
+    title: 'Paper checklists disappear',
+    desc: 'Closing checklists get thrown away. Opening checklists are in someone\'s pocket. Temperature logs are illegible. You have no idea if critical tasks got done.'
   },
   {
     icon: '🤷',
-    title: 'Zero accountability',
-    desc: '"I thought someone else did it." No record of who completed what, or when.'
+    title: 'Staff don\'t know what to do',
+    desc: 'New hires get a 2-hour verbal walkthrough they forget by shift 2. Recipes aren\'t standardized. Allergen protocols exist somewhere. Training takes forever.'
+  },
+  {
+    icon: '🔥',
+    title: 'You can\'t see what\'s happening',
+    desc: 'You\'re in the office. Your kitchen is chaos. By the time you check in person, the damage is done. No data. No visibility. Always firefighting.'
   }
 ];
 

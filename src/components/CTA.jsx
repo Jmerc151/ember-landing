@@ -32,21 +32,21 @@ export default function CTA() {
             fontFamily: 'var(--serif)', fontSize: 'clamp(32px, 5vw, 52px)',
             fontWeight: 600, color: 'var(--cream)', lineHeight: 1.1,
             marginBottom: 16
-          }}>Ready to run a tighter kitchen?</h2>
+          }}>Your kitchen deserves better than paper.</h2>
 
           <p style={{
             fontSize: 17, color: 'var(--cream-dim)', fontWeight: 300,
             maxWidth: 480, margin: '0 auto 40px', lineHeight: 1.6
           }}>
-            Start your 14-day free trial. No credit card required.
+            Get 14 days free. See why 450+ restaurants choose Ember.
           </p>
 
           <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 48 }}>
             <a href="https://sous-frontend.vercel.app" className="btn-primary" style={{ fontSize: 18, padding: '18px 44px' }}>
-              Start Free Trial →
+              Start Your Free Trial
             </a>
-            <a href="#pricing" className="btn-outline">
-              View Pricing
+            <a href="mailto:johnmercurio151@gmail.com?subject=Ember Demo Request" className="btn-outline">
+              Schedule a Demo
             </a>
           </div>
 

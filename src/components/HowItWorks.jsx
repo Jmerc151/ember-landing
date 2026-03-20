@@ -1,18 +1,18 @@
 const steps = [
   {
     num: '01',
-    title: 'Set up your kitchen',
-    desc: 'Create your account, add your checklists and sidework assignments. Takes about 2 minutes.'
+    title: 'Sign up in 2 minutes',
+    desc: 'Create your restaurant account. Add your kitchen staff. Done.'
   },
   {
     num: '02',
-    title: 'Share one link',
-    desc: 'Text a single link to your staff. They tap it and they\'re in\u2014no downloads, no sign-ups.'
+    title: 'Build your Kitchen Bible',
+    desc: 'Upload recipes, procedures, and standards. Our AI helps standardize them. Or use our templates to get started instantly.'
   },
   {
     num: '03',
-    title: 'Your team gets to work',
-    desc: 'Staff see their checklists, sidework, and team chat. You see who\'s completing what, in real time.'
+    title: 'Watch your team execute',
+    desc: 'Staff complete checklists from their phones. You see everything in real-time. Real accountability. Real visibility.'
   }
 ];
 

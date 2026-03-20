@@ -2,17 +2,15 @@ const plans = [
   {
     name: 'Starter',
     price: 49,
-    period: '/mo',
-    desc: 'Perfect for a single location getting organized.',
+    period: '/mo per location',
+    desc: 'Solo operators and small kitchens getting organized.',
     features: [
-      'Opening & closing checklists',
-      'Sidework assignments',
+      'Kitchen Bible',
+      'Basic checklists',
+      'Staff access (up to 10)',
       'Recipe management',
-      'Prep lists & par tracking',
-      'Team chat & announcements',
       'One-link staff access',
-      'AI-powered setup',
-      '1 location'
+      'Email support'
     ],
     cta: 'Start Free Trial',
     accent: false
@@ -20,17 +18,16 @@ const plans = [
   {
     name: 'Pro',
     price: 99,
-    period: '/mo',
-    desc: 'For serious operators who want full kitchen control.',
+    period: '/mo per location',
+    desc: 'Growing restaurants with multiple shifts.',
     badge: 'Most Popular',
     features: [
       'Everything in Starter, plus:',
+      'Real-time analytics',
       'Temperature logging & alerts',
-      'Completion reporting dashboard',
-      'Recipe costing calculator',
-      'Food waste tracking',
+      'AI-powered onboarding',
       'Staff training tracker',
-      'CSV & PDF export',
+      'Priority support',
       'Up to 5 locations'
     ],
     cta: 'Start Free Trial',
@@ -40,16 +37,14 @@ const plans = [
     name: 'Enterprise',
     price: null,
     period: '',
-    desc: 'Multi-location chains with custom needs.',
+    desc: 'Multi-location and corporate kitchens.',
     features: [
       'Everything in Pro, plus:',
       'Unlimited locations',
-      'Multi-location dashboard',
-      'Toast POS integration',
-      'Health inspection prep mode',
-      'Custom checklist templates',
-      'Priority support',
-      'Dedicated onboarding'
+      'Custom branding',
+      'Advanced integrations',
+      'Dedicated onboarding',
+      'SLA support'
     ],
     cta: 'Contact Us',
     accent: false
@@ -75,7 +70,7 @@ export default function Pricing() {
             fontSize: 17, color: 'var(--cream-dim)', fontWeight: 300,
             maxWidth: 480, margin: '0 auto', lineHeight: 1.6
           }}>
-            14-day free trial on all plans. No credit card required.
+            14-day free trial on all plans. No credit card required. Cancel anytime.
           </p>
         </div>
 
@@ -125,7 +120,7 @@ export default function Pricing() {
                     <span style={{ fontSize: 48, fontWeight: 700, color: 'var(--cream)', lineHeight: 1 }}>
                       ${plan.price}
                     </span>
-                    <span style={{ fontSize: 16, color: 'var(--cream-faint)', fontWeight: 400 }}>
+                    <span style={{ fontSize: 14, color: 'var(--cream-faint)', fontWeight: 400 }}>
                       {plan.period}
                     </span>
                   </span>

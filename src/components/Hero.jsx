@@ -26,7 +26,7 @@ export default function Hero() {
           fontWeight: 600, lineHeight: 1.05, marginBottom: 24,
           color: 'var(--cream)', letterSpacing: '-0.02em'
         }}>
-          Your kitchen,<br />running like clockwork.
+          Your kitchen team,<br />finally on the same page.
         </h1>
 
         <p style={{
@@ -34,11 +34,11 @@ export default function Hero() {
           color: 'var(--cream-dim)', maxWidth: 580, margin: '0 auto 48px',
           fontWeight: 300
         }}>
-          Ember gives restaurant teams one place for checklists, sidework, and communication&mdash;no more clipboards, group texts, or guesswork.
+          Ember replaces paper checklists, group texts, and spreadsheets with one app your staff actually uses. Real-time checklists. Kitchen Bible. Done.
         </p>
 
         <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <a href="https://sous-frontend.vercel.app" className="btn-primary">Get Started Free</a>
+          <a href="https://sous-frontend.vercel.app" className="btn-primary">Start Free 14-Day Trial</a>
           <a href="#features" className="btn-outline">See Features</a>
         </div>
       </div>

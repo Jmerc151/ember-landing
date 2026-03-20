@@ -1,26 +1,26 @@
 const features = [
   {
-    icon: '☀️',
-    title: 'Opening & Closing Checklists',
-    desc: 'Digital checklists your team actually completes. Track who signed off and when. Never wonder if the walk-in was checked again.',
+    icon: '📖',
+    title: 'Kitchen Bible',
+    desc: 'Your entire kitchen operations manual in one searchable app. Recipes, prep templates, allergen matrices, procedures. Every staff member has access on their phone, 24/7. New staff get up to speed in days instead of weeks.',
     accent: '#B8922A'
   },
   {
-    icon: '🧹',
-    title: 'Sidework Assignments',
-    desc: 'Assign and rotate sidework across your team. Clear accountability, no more arguments about who did what last shift.',
+    icon: '🤖',
+    title: 'AI Onboarding',
+    desc: 'Don\'t spend hours training new hires. Ember\'s AI generates personalized onboarding checklists, quizzes, and progress tracking automatically. Each person learns at their own pace. Faster hiring, better retention.',
     accent: '#2D7A52'
   },
   {
-    icon: '💬',
-    title: 'Team Chat',
-    desc: 'Keep kitchen communication in one place. Pin important updates so they don\'t get lost in a group text.',
+    icon: '✅',
+    title: 'Real-Time Checklists',
+    desc: 'Opening. Closing. Temperature logs. Deep clean. Every critical task becomes a checklist that staff complete on their phone. You see completion in real-time. Zero guessing. Full accountability.',
     accent: '#5B8A72'
   },
   {
     icon: '🔗',
     title: 'One-Link Staff Access',
-    desc: 'Text one link to your team. They tap it and they\'re in\u2014no accounts, no passwords, no friction.',
+    desc: 'Text one link to your team. They tap it and they\'re in\u2014no accounts, no passwords, no friction. Works on any phone.',
     accent: '#B8922A'
   }
 ];
